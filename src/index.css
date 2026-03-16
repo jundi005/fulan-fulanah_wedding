@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-script: "Allura", cursive;
+}
+
+@layer utilities {
+  .glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 32px 0 rgba(225, 175, 190, 0.2);
+  }
+  .arch-frame {
+    border-radius: 10rem 10rem 0 0;
+  }
+  .text-gradient {
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-image: linear-gradient(to right, #9f1239, #be185d);
+  }
+  .bg-pattern {
+    background-image: radial-gradient(#fecdd3 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+  .input-elegant {
+    @apply w-full border-b border-rose-200 bg-transparent px-0 py-3 text-slate-700 focus:border-rose-500 focus:ring-0 outline-none transition-colors;
+  }
+}
+
+body {
+  background-color: #fff1f2; /* rose-50 */
+  color: #4c0519; /* rose-950 */
+  overflow-x: hidden;
+}
+
